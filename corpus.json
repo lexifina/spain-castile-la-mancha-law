@@ -1,0 +1,21 @@
+{
+ "corpus": "es/castile-la-mancha/acts",
+ "path": "spain/castile-la-mancha/acts",
+ "acts": 161,
+ "future_branch": "futuro",
+ "publisher": "Agencia Estatal Boletín Oficial del Estado, legislación consolidada (www.boe.es)",
+ "name": "Castilla-La Mancha",
+ "code": "ES-CM",
+ "language": "es",
+ "coverage": "161 acts, 347 dated versions from 1982-08-17 to 2026-01-01",
+ "history": "in-force",
+ "history_from": "1982-08-17",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Agencia Estatal Boletín Oficial del Estado, legislación consolidada (www.boe.es).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
