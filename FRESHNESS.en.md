@@ -10,6 +10,6 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 - The official source last read and every act held here checked against it: **2026-11-23 13:53 UTC**.
 - Acts held here: 161; current at the source: 137; changed at the source since the version held here: 24; no longer at the source: 0.
-- Not published: 31 (changed at the source since the version held here: 24, the source has not published its text yet: 7); with no reason: 0.
+- Not published: 31 (changed at the source since the version held here: 24, new at the source, not published here yet: 1, the source has not published its text yet: 6); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).

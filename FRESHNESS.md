@@ -10,6 +10,6 @@ Cómo mide global-law lo actualizado que está cada país: [global-law FRESHNESS
 
 - Última lectura de la fuente oficial con cada norma de este repositorio comprobada frente a ella: **2026-11-23 13:53 UTC**.
 - Normas en este repositorio: 161; al día con la fuente: 137; modificadas en la fuente después de la versión de aquí: 24; ya no están en la fuente: 0.
-- Sin publicar: 31 (modificada en la fuente después de la versión de aquí: 24, la fuente aún no ha publicado su texto: 7); sin motivo: 0.
+- Sin publicar: 31 (modificada en la fuente después de la versión de aquí: 24, nueva en la fuente, aún no publicada aquí: 1, la fuente aún no ha publicado su texto: 6); sin motivo: 0.
 
 En detalle: [monitoring/](monitoring/README.md). Para programas: [data/checks/latest.json](data/checks/latest.json).
