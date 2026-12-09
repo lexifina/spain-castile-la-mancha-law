@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-07T15:29:54Z",
+ "generated": "2026-12-09T16:35:52Z",
  "latest": {
   "boe-autonomico|spain/castile-la-mancha/acts": {
-   "attempt": 8,
+   "attempt": 1,
    "audit": null,
    "census": {
-    "awaiting_text": 7,
+    "awaiting_text": 6,
     "current": 137,
     "gone": 0,
     "held": 161,
     "listed_without_text": 0,
-    "newest_at_source": "BOE-A-2025-18966",
+    "newest_at_source": "BOE-A-2026-25579",
     "newest_in_repo": "BOE-A-2025-18966",
     "out_of_scope": 0,
     "pending": 24,
     "repo": 161,
-    "source_in_scope": 161
+    "source_in_scope": 162
    },
-   "check_id": "es-boe-autonomico-20261207T151108Z",
+   "check_id": "es-boe-autonomico-20261209T162420Z",
    "commits": null,
    "corpus": "spain/castile-la-mancha/acts",
    "error": "KeyError: 'backfill'",
-   "finished": "2026-12-07T15:13:00Z",
+   "finished": "2026-12-09T16:25:33Z",
    "flags": [
     {
      "detail": "20 norms new or updated at the BOE over 7 days ago are not here in that form",
@@ -29,24 +29,31 @@
     }
    ],
    "gap": 31,
-   "note": "the BOE's list of 12506 consolidated norms (8878 Estatal, 3628 Autonómico) was read once at 15:06 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261207T150602Z); this repository's data run to 2026-10-30",
+   "note": "the BOE's list of 12507 consolidated norms (8878 Estatal, 3629 Autonómico) was read once at 15:29 UTC for the 20 Spanish corpora (check es-boe-estatal-20261209T152941Z); this repository's data run to 2026-10-30",
    "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 38,
+   "requests": 40,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
-    "changed": [],
+    "added": [
+     "BOE-A-2026-25579"
+    ],
+    "changed": [
+     "BOE-A-1982-20820",
+     "BOE-A-2002-6235",
+     "BOE-A-2011-7840",
+     "DOCM-q-2023-90063"
+    ],
     "removed": []
    },
-   "snapshot": "2026-12-05T06:15:30Z",
+   "snapshot": "2026-12-09T13:05:08Z",
    "source": "boe-autonomico",
-   "started": "2026-12-07T15:11:08Z",
+   "started": "2026-12-09T16:24:20Z",
    "unexplained": 0,
    "verify": null
   }
