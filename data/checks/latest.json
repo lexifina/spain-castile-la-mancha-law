@@ -1,42 +1,42 @@
 {
- "generated": "2026-12-09T23:13:37Z",
+ "generated": "2026-12-10T15:18:07Z",
  "latest": {
   "boe-autonomico|spain/castile-la-mancha/acts": {
-   "attempt": 7,
+   "attempt": 9,
    "audit": null,
    "census": {
-    "awaiting_text": 6,
-    "current": 137,
+    "awaiting_text": 2,
+    "current": 123,
     "gone": 0,
     "held": 161,
     "listed_without_text": 0,
     "newest_at_source": "BOE-A-2026-25579",
     "newest_in_repo": "BOE-A-2025-18966",
     "out_of_scope": 0,
-    "pending": 24,
+    "pending": 38,
     "repo": 161,
     "source_in_scope": 162
    },
-   "check_id": "es-boe-autonomico-20261209T230438Z",
+   "check_id": "es-boe-autonomico-20261210T150849Z",
    "commits": null,
    "corpus": "spain/castile-la-mancha/acts",
    "error": "KeyError: 'backfill'",
-   "finished": "2026-12-09T23:05:52Z",
+   "finished": "2026-12-10T15:10:38Z",
    "flags": [
     {
-     "detail": "20 norms new or updated at the BOE over 7 days ago are not here in that form",
+     "detail": "11 norms new or updated at the BOE over 7 days ago are not here in that form",
      "flag": "publish-lag"
     }
    ],
-   "gap": 31,
-   "note": "the BOE's list of 12507 consolidated norms (8878 Estatal, 3629 Autonómico) was read once at 23:01 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261209T230133Z); this repository's data run to 2026-10-30",
+   "gap": 41,
+   "note": "the BOE's list of 12507 consolidated norms (8878 Estatal, 3629 Autonómico) was read once at 15:05 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261210T150542Z); this repository's data run to 2026-10-30",
    "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 39,
+   "requests": 53,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -44,9 +44,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-09T13:05:08Z",
+   "snapshot": "2026-12-10T12:56:22Z",
    "source": "boe-autonomico",
-   "started": "2026-12-09T23:04:38Z",
+   "started": "2026-12-10T15:08:49Z",
    "unexplained": 0,
    "verify": null
   }
