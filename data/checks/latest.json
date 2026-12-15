@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-14T15:18:28Z",
+ "generated": "2026-12-15T15:18:39Z",
  "latest": {
   "boe-autonomico|spain/castile-la-mancha/acts": {
-   "attempt": 9,
+   "attempt": 8,
    "audit": null,
    "census": {
     "awaiting_text": 3,
@@ -17,11 +17,11 @@
     "repo": 161,
     "source_in_scope": 162
    },
-   "check_id": "es-boe-autonomico-20261214T150846Z",
+   "check_id": "es-boe-autonomico-20261215T150843Z",
    "commits": null,
    "corpus": "spain/castile-la-mancha/acts",
    "error": "KeyError: 'backfill'",
-   "finished": "2026-12-14T15:10:35Z",
+   "finished": "2026-12-15T15:10:32Z",
    "flags": [
     {
      "detail": "11 norms new or updated at the BOE over 7 days ago are not here in that form",
@@ -29,14 +29,14 @@
     }
    ],
    "gap": 42,
-   "note": "the BOE's list of 12508 consolidated norms (8879 Estatal, 3629 Autonómico) was read once at 15:05 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261214T150539Z); this repository's data run to 2026-10-30",
+   "note": "the BOE's list of 12509 consolidated norms (8880 Estatal, 3629 Autonómico) was read once at 15:05 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261215T150536Z); this repository's data run to 2026-10-30",
    "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 53,
+   "requests": 54,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -44,9 +44,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-14T13:13:31Z",
+   "snapshot": "2026-12-15T12:02:09Z",
    "source": "boe-autonomico",
-   "started": "2026-12-14T15:08:46Z",
+   "started": "2026-12-15T15:08:43Z",
    "unexplained": 0,
    "verify": null
   }
