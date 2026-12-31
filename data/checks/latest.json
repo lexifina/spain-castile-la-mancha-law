@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T06:13:58Z",
+ "generated": "2026-12-31T06:56:35Z",
  "latest": {
   "boe-autonomico|spain/castile-la-mancha/acts": {
    "attempt": 1,
@@ -15,47 +15,52 @@
    "census": {
     "awaiting_text": 2,
     "checked": 1,
-    "current": 124,
+    "current": 123,
     "gone": 0,
     "held": 161,
     "listed_without_text": 0,
     "newest_at_source": "BOE-A-2026-25579",
     "newest_in_repo": "BOE-A-2025-18966",
     "out_of_scope": 0,
-    "pending": 37,
+    "pending": 38,
     "repo": 161,
     "source_in_scope": 162
    },
-   "check_id": "es-boe-autonomico-20261229T061139Z",
+   "check_id": "es-boe-autonomico-20261231T065403Z",
    "commits": null,
    "corpus": "spain/castile-la-mancha/acts",
    "error": null,
-   "finished": "2026-12-29T06:11:49Z",
+   "finished": "2026-12-31T06:54:14Z",
    "flags": [
     {
-     "detail": "37 norms new or updated at the BOE over 7 days ago are not here in that form after this check's update",
+     "detail": "35 norms new or updated at the BOE over 7 days ago are not here in that form after this check's update",
      "flag": "publish-lag"
     }
    ],
-   "gap": 40,
-   "note": "the BOE's list of 12520 consolidated norms (8890 Estatal, 3630 Autonómico) was read once at 05:19 UTC for the 20 Spanish corpora (check es-boe-estatal-20261229T051859Z); this repository's data run to 2026-10-30",
-   "outcome": "no-change",
+   "gap": 41,
+   "note": "the BOE's list of 12524 consolidated norms (8892 Estatal, 3632 Autonómico) was read once at 05:15 UTC for the 20 Spanish corpora (check es-boe-estatal-20261231T051544Z); this repository's data run to 2026-10-30",
+   "outcome": "changed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 16,
+   "requests": 15,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "BOE-A-1982-20820",
+     "BOE-A-2012-10756",
+     "DOCM-q-2002-90021",
+     "DOCM-q-2023-90063"
+    ],
     "removed": []
    },
-   "snapshot": "2026-12-28T14:59:06Z",
+   "snapshot": "2026-12-30T12:46:31Z",
    "source": "boe-autonomico",
-   "started": "2026-12-29T06:11:39Z",
+   "started": "2026-12-31T06:54:03Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,

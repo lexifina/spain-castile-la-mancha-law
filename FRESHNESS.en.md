@@ -8,9 +8,9 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### BOE consolidated legislation, autonomous communities (open data) · `spain/castile-la-mancha/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-29 06:11 UTC**.
-- Acts held here: 161; current at the source: 124; changed at the source since the version held here: 37; no longer at the source: 0.
+- The official source last read and every act held here checked against it: **2026-12-31 06:54 UTC**.
+- Acts held here: 161; current at the source: 123; changed at the source since the version held here: 38; no longer at the source: 0.
 - Compared with the source in this read: 1 of the 161 acts held here; the others were not compared in this read (see the check's note).
-- Not published: 40 (changed at the source since the version held here: 37, in force later: 1, the source has not published its text yet: 2); with no reason: 0.
+- Not published: 41 (changed at the source since the version held here: 38, in force later: 1, the source has not published its text yet: 2); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
